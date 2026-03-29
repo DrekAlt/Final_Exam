@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500&family=Poppins:wght@300;400;600&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #0f172a;
+    color: #e2e8f0;
+}
+
+/* HERO HEADER WITH IMAGE */
+.hero {
+    background: linear-gradient(rgba(2,6,23,0.7), rgba(2,6,23,0.9)),
+    url('images/header.jpg') center/cover;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+/* NAV */
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* DESCRIPTION */
+.desc {
+    max-width: 600px;
+    margin: auto;
+}
+
+/* FEATURE */
+.feature {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* SERVICES */
+#services {
+    padding: 40px;
+}
+
+.service-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #1e293b;
+    padding: 20px;
+    margin: 15px auto;
+    border-radius: 20px;
+    max-width: 700px;
+}
+
+.service-card img {
+    width: 120px;
+    border-radius: 10px;
+}
+
+/* ABOUT */
+.about-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.about-images img {
+    width: 120px;
+    margin: 5px;
+}
+
+.about-boxes {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.box {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 20px;
+    width: 200px;
+}
+
+/* BUTTON */
+button {
+    background: #38bdf8;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+/* FOOTER */
+footer {
+    background: #020617;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
